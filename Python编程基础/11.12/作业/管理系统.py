@@ -58,6 +58,7 @@ while True:
             found=False
             for stu in students:
                 if stu["id"] == mod_id:
+                    stu["id"] = input("请输入修改后的学生学号：")
                     stu["name"] = input("请输入修改后的学生姓名：")
                     stu["class"] = input("请输入修改后的学生班级：")
                     stu["tele"] = input("请输入修改后的学生电话号码：")

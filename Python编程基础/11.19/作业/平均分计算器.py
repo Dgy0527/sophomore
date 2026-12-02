@@ -25,7 +25,7 @@ if __name__=="__main__":
 """
 # 满分代码
 def get_average(scores):
-    """计算去掉一个最高分、一个最低分后的平均分，兼容重复极值场景"""
+    ""计算去掉一个最高分、一个最低分后的平均分，兼容重复极值场景""
     if len(scores) < 3:
         raise ValueError("输入分数数量不能少于3个,无法完成去高低分计算")
     sorted_scores = sorted(scores)
