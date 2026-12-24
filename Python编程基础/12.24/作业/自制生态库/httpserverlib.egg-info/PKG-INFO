@@ -1,0 +1,6 @@
+Metadata-Version: 2.1
+Name: httpserverlib
+Version: 1.0.0
+Summary: 自制python库，一键启动简易HTTP文件服务器
+Author: student
+Requires-Python: >=3.7

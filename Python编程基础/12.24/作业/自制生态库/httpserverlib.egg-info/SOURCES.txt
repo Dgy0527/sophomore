@@ -1,0 +1,7 @@
+setup.py
+httpserverlib/__init__.py
+httpserverlib/server.py
+httpserverlib.egg-info/PKG-INFO
+httpserverlib.egg-info/SOURCES.txt
+httpserverlib.egg-info/dependency_links.txt
+httpserverlib.egg-info/top_level.txt
